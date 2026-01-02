@@ -1,0 +1,16 @@
+langchain
+langgraph
+langchain_openai
+chromadb
+beautifulsoup4
+rank_bm25
+lxml
+sentence-transformers
+ragas
+arxiv
+rich
+sec-api
+unstructured[html]
+tavily-python
+requests
+ipython
